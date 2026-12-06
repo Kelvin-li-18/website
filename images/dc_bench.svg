@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 236" role="img" aria-labelledby="title description">
+  <title id="title">Memory that changes the decision</title>
+  <desc id="description">Two histories differ in one earlier detail. The current screen is the same, but the correct next actions differ.</desc>
+  <rect width="352" height="236" fill="white"/>
+  <g font-family="Arial, sans-serif" font-size="21" fill="#374151" text-anchor="middle">
+    <text x="91" y="28">History A</text>
+    <text x="261" y="28">History B</text>
+    <g fill="#cbd5df">
+      <rect x="25" y="46" width="132" height="6" rx="3"/>
+      <rect x="25" y="81" width="132" height="6" rx="3"/>
+      <rect x="195" y="46" width="132" height="6" rx="3"/>
+      <rect x="195" y="81" width="132" height="6" rx="3"/>
+    </g>
+    <rect x="25" y="62" width="94" height="9" rx="3" fill="#337db4"/>
+    <rect x="195" y="62" width="132" height="9" rx="3" fill="#ae7753"/>
+    <path d="M91 101v17h170v-17M176 118v16" fill="none" stroke="#a9b6c3" stroke-width="2"/>
+    <text x="176" y="158" fill="#555d66">Same current screen</text>
+    <path d="M176 172v15M91 200v-13h170v13" fill="none" stroke="#a9b6c3" stroke-width="2"/>
+    <text x="91" y="227" fill="#175c96">Action A</text>
+    <text x="261" y="227" fill="#925e3d">Action B</text>
+  </g>
+</svg>

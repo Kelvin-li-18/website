@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="32" height="32" shape-rendering="crispEdges">
+  <title>Pixel Kelvin</title>
+  <path fill="#211e2b" d="M6 0h4v1h-4ZM4 1h2v1h-2ZM8 1h4v1h-4ZM3 2h1v1h-1ZM7 2h6v1h-6ZM2 3h1v1h-1ZM5 3h2v1h-2ZM9 3h5v1h-5ZM2 4h4v1h-4ZM10 4h2v1h-2ZM13 4h1v1h-1ZM2 5h2v1h-2ZM11 5h3v1h-3ZM2 6h1v1h-1ZM13 6h1v1h-1ZM2 7h1v1h-1ZM13 7h1v1h-1ZM3 11h1v1h-1ZM12 11h1v1h-1ZM2 12h1v1h-1ZM4 12h1v1h-1ZM11 12h1v1h-1ZM13 12h1v1h-1ZM1 13h1v1h-1ZM4 13h2v1h-2ZM10 13h2v1h-2ZM14 13h1v1h-1ZM1 14h1v1h-1ZM6 14h1v1h-1ZM9 14h1v1h-1ZM14 14h1v1h-1ZM0 15h1v1h-1ZM7 15h2v1h-2ZM15 15h1v1h-1Z"/>
+  <path fill="#403749" d="M6 1h2v1h-2ZM4 2h1v1h-1ZM6 2h1v1h-1ZM3 3h2v1h-2ZM12 4h1v1h-1Z"/>
+  <path fill="#66566a" d="M5 2h1v1h-1Z"/>
+  <path fill="#ffcd9f" d="M7 3h2v1h-2ZM6 4h4v1h-4ZM4 5h7v1h-7ZM7 6h2v1h-2ZM2 8h1v1h-1ZM7 8h2v1h-2ZM13 8h1v1h-1ZM3 9h1v1h-1ZM7 9h2v1h-2ZM12 9h1v1h-1ZM3 10h1v1h-1ZM5 10h1v1h-1ZM7 10h2v1h-2ZM10 10h1v1h-1ZM12 10h1v1h-1ZM5 11h2v1h-2ZM9 11h2v1h-2ZM5 12h6v1h-6ZM7 14h2v1h-2Z"/>
+  <path fill="#475970" d="M3 6h1v1h-1ZM12 6h1v1h-1ZM2 13h1v1h-1ZM13 13h1v1h-1ZM4 14h1v1h-1ZM11 14h1v1h-1ZM6 15h1v1h-1ZM9 15h1v1h-1Z"/>
+  <path fill="#342434" d="M4 6h3v1h-3ZM9 6h3v1h-3ZM3 7h1v1h-1ZM7 7h2v1h-2ZM12 7h1v1h-1ZM3 8h1v1h-1ZM12 8h1v1h-1ZM4 9h3v1h-3ZM9 9h3v1h-3Z"/>
+  <path fill="#de896b" d="M1 7h1v1h-1ZM14 7h1v1h-1ZM1 8h1v1h-1ZM14 8h1v1h-1ZM2 9h1v1h-1ZM13 9h1v1h-1ZM4 11h1v1h-1ZM11 11h1v1h-1ZM6 13h4v1h-4Z"/>
+  <path fill="#fff3dd" d="M4 7h1v1h-1ZM6 7h1v1h-1ZM9 7h1v1h-1ZM11 7h1v1h-1ZM4 8h1v1h-1ZM6 8h1v1h-1ZM9 8h1v1h-1ZM11 8h1v1h-1Z"/>
+  <path fill="#211c2c" d="M5 7h1v1h-1ZM10 7h1v1h-1ZM5 8h1v1h-1ZM10 8h1v1h-1Z"/>
+  <path fill="#fb927c" d="M4 10h1v1h-1ZM11 10h1v1h-1Z"/>
+  <path fill="#974037" d="M6 10h1v1h-1ZM9 10h1v1h-1ZM7 11h2v1h-2Z"/>
+  <path fill="#24344b" d="M3 12h1v1h-1ZM12 12h1v1h-1ZM3 13h1v1h-1ZM12 13h1v1h-1ZM2 14h2v1h-2ZM5 14h1v1h-1ZM10 14h1v1h-1ZM12 14h2v1h-2ZM1 15h5v1h-5ZM10 15h5v1h-5Z"/>
+</svg>
