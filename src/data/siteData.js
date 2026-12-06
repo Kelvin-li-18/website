@@ -75,6 +75,7 @@ export const siteData = {
       id: "dwm-emnlp-2026",
       title: "Discriminative World Models for Web Agents",
       venue: "EMNLP 2026 (Findings)",
+      conference: "emnlp",
       authors: [
         { name: "Kelvin Li", equal: true }, { name: "Dhruv Pendharkar", equal: true },
         { name: "Anish Pahilajani" }, { name: "Chuyi Shang" }, { name: "Leon Oks" },
@@ -93,6 +94,7 @@ export const siteData = {
       id: "livr-cvpr-2026",
       title: "Latent Implicit Visual Reasoning",
       venue: "CVPR 2026",
+      conference: "cvpr",
       authors: [
         { name: "Kelvin Li", equal: true }, { name: "Chuyi Shang", equal: true },
         { name: "Leonid Karlinsky" }, { name: "Rogerio Feris" },

@@ -115,6 +115,21 @@ strong { font-weight: 600; }
 .research-authors strong { color: var(--ink); }
 .research-authors sup { font-size: 0.8em; }
 .research-venue { margin-top: 0.18rem; font-weight: 500; }
+.research-venue[data-conference] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15rem 0.55rem;
+  margin-top: 0.35rem;
+}
+.research-venue[data-conference] > :first-child {
+  padding: 0.06rem 0.45rem;
+  border-radius: 0.3rem;
+  font-weight: 600;
+  white-space: nowrap;
+  background: #e3efff;
+  color: #154e89;
+}
 .equal-credit { white-space: nowrap; font-weight: 400; }
 .research-copy .link-list { margin-top: 0.25rem; }
 .research-description { margin-top: 0.55rem; text-wrap: pretty; }

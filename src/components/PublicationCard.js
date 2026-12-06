@@ -36,7 +36,7 @@ function VideoTeaser({ video, image, imageAlt }) {
 }
 
 export default function PublicationCard({ publication }) {
-  const { id, title, venue, authors, links, description, image, imageAlt, video } = publication;
+  const { id, title, venue, conference, authors, links, description, image, imageAlt, video } = publication;
   const titleId = id + "-title";
 
   return (
@@ -61,10 +61,10 @@ export default function PublicationCard({ publication }) {
             </React.Fragment>
           ))}
         </p>
-        <p className="research-venue">
-          {venue}
+        <p className="research-venue" data-conference={conference}>
+          <span>{venue}</span>
           {authors.some((author) => author.equal) && (
-            <span className="equal-credit"> · * Equal contribution</span>
+            <span className="equal-credit">{!conference && " · "}* Equal contribution</span>
           )}
         </p>
         <LinkList links={links} />
