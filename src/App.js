@@ -6,29 +6,40 @@ import PublicationCard from "./components/PublicationCard";
 import { siteData } from "./data/siteData";
 
 export default function App() {
-  const { profile, socialLinks, publications, academicService } = siteData;
-
+  const { profile, socialLinks, publications, teaching, academicService } = siteData;
   return (
-    <main className="min-h-screen bg-white text-black">
+    <main>
       <Container>
         <Header profile={profile} socialLinks={socialLinks} />
-
-        <Section title="Selected Publications">
-          <div className="space-y-4">
-            {publications.map((publication) => (
-              <PublicationCard
-                key={publication.id}
-                publication={publication}
-              />
-            ))}
+        <Section title="Selected Research">
+          <div className="research-list">
+            {publications.map((publication) => <PublicationCard key={publication.id} publication={publication} />)}
           </div>
         </Section>
-
-        <Section title="Academic Service">
-          <div className="space-y-1 text-sm leading-6 text-black sm:text-base">
+        <Section title="Teaching & Academic Service">
+          <div className="service-list">
+            {teaching.map((position) => (
+              <div key={position.id}>
+                <p>
+                  <strong>{position.role}</strong>,{" "}
+                  <a href={position.href} target="_blank" rel="noopener noreferrer">{position.course}</a>
+                </p>
+                <p className="service-detail">
+                  {position.institution} · {position.term}. Instructors:{" "}
+                  {position.instructors.map((instructor, index) => (
+                    <React.Fragment key={instructor.href}>
+                      {index > 0 && " and "}
+                      <a href={instructor.href} target="_blank" rel="noopener noreferrer">{instructor.name}</a>
+                    </React.Fragment>
+                  ))}
+                  .
+                </p>
+              </div>
+            ))}
             {academicService.map((service) => (
-              <p key={`${service.venue}-${service.year}`}>
-                {service.role}, {service.venue} {service.year}
+              <p key={service.role}>
+                <strong>{service.role}</strong>,{" "}
+                {service.venues.map((venue) => `${venue.name} ${venue.year}`).join(", ")}
               </p>
             ))}
           </div>
