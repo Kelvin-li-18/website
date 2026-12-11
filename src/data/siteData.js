@@ -22,8 +22,6 @@ export const siteData = {
         representations can, in turn, guide what agents learn next.
       </>
     ),
-    researchAreas:
-      "My work spans latent and visual reasoning, world models, agent memory, and robotics.",
   },
   socialLinks: [
     { label: "Email", href: "mailto:kelvin.li.jm@gmail.com" },

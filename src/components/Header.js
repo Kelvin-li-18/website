@@ -16,7 +16,6 @@ export default function Header({ profile, socialLinks }) {
       </div>
       <div className="research-statement">
         <p>{profile.researchStatement}</p>
-        <p>{profile.researchAreas}</p>
       </div>
     </header>
   );
