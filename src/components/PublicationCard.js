@@ -61,13 +61,15 @@ export default function PublicationCard({ publication }) {
             </React.Fragment>
           ))}
         </p>
-        <p className="research-venue" data-conference={conference}>
-          <span>{venue}</span>
-          {authors.some((author) => author.equal) && (
-            <span className="equal-credit">{!conference && " · "}* Equal contribution</span>
-          )}
-        </p>
-        <LinkList links={links} />
+        <div className="research-meta">
+          <p className="research-venue" data-conference={conference}>
+            <span>{venue}</span>
+            {authors.some((author) => author.equal) && (
+              <span className="equal-credit">{!conference && " · "}* Equal contribution</span>
+            )}
+          </p>
+          <LinkList links={links} />
+        </div>
         <p className="research-description">{description}</p>
       </div>
     </article>
