@@ -6,7 +6,7 @@ export const siteData = {
     photo: "/images/profile.jpg",
     description: (
       <>
-        I am a 5th-Year M.S. student in EECS at UC Berkeley, where I previously
+        I am an M.S. student in EECS at UC Berkeley, where I previously
         studied EECS and Mathematics as an undergraduate. I am advised by{" "}
         <a href="https://people.eecs.berkeley.edu/~trevor/" target="_blank" rel="noopener noreferrer">Prof. Trevor Darrell</a>{" "}
         and work closely with{" "}
