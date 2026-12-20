@@ -1,19 +1,19 @@
 {
   "files": {
-    "main.css": "/static/css/main.0e9c5890.css",
-    "main.js": "/static/js/main.24d64bc9.js",
+    "main.css": "/static/css/main.9114111b.css",
+    "main.js": "/static/js/main.10996acf.js",
     "static/js/453.bb828c5d.chunk.js": "/static/js/453.bb828c5d.chunk.js",
     "static/media/newsreader-italic.woff2": "/static/media/newsreader-italic.eeccb564d0dcf4f44268.woff2",
     "static/media/newsreader.woff2": "/static/media/newsreader.f30c651d14705c299705.woff2",
     "static/media/source-sans-3.woff2": "/static/media/source-sans-3.95650c86f4afb79ba731.woff2",
     "static/media/source-sans-3-italic.woff2": "/static/media/source-sans-3-italic.31675fba6c6d39979f3a.woff2",
     "index.html": "/index.html",
-    "main.0e9c5890.css.map": "/static/css/main.0e9c5890.css.map",
-    "main.24d64bc9.js.map": "/static/js/main.24d64bc9.js.map",
+    "main.9114111b.css.map": "/static/css/main.9114111b.css.map",
+    "main.10996acf.js.map": "/static/js/main.10996acf.js.map",
     "453.bb828c5d.chunk.js.map": "/static/js/453.bb828c5d.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.0e9c5890.css",
-    "static/js/main.24d64bc9.js"
+    "static/css/main.9114111b.css",
+    "static/js/main.10996acf.js"
   ]
 }
